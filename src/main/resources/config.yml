@@ -1,0 +1,70 @@
+base_item:
+  id: "elemental_block" # Do not change under any circumstances!
+  name: "&7&lЭлементный блок" # Название (можете менять)
+  texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTUyOGJlNmQ0MjYzZGFkY2U2MTNhN2JiYzA0MjNhYTc2YTM5Yzc0ODQ2NzAyZmE4NWMyNzg3YTdmNTNjNCJ9fX0="
+  recipe: # You can change it, you can use any letters from A-Z, the main thing is that they do not repeat.
+    shape: # Arrangement of ingredients in the workbench
+      - " I "
+      - "IDI"
+      - " I "
+    ingredients: # Describe the ingredients: Letter: item
+      I: IRON_INGOT
+      D: DIAMOND
+# You can add your own runes by adding them after "runes:"
+runes:
+  speed_rune:
+    name: "&e&lЯдро скорости&r" # Name (you can change it)
+    texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2JmYjQxZjg2NmU3ZThlNTkzNjU5OTg2YzlkNmU4OGNkMzc2NzdiM2Y3YmQ0NDI1M2U1ODcxZTY2ZDFkNDI0In19fQ==" # Текстура (можете менять)
+    attribute: "GENERIC_MOVEMENT_SPEED" # Attribute (you can change it)
+    amount: 0.06 # 6% to speed (can be changed)
+    recipe:
+      shape:
+        - "GGG"
+        - "GSG"
+        - "GXG"
+      ingredients:
+        G: GOLD_INGOT
+        S: SUGAR
+        X: "BASE_ITEM"
+  attack_rune:
+    name: "&6&lЯдро урона&r"
+    texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTRkODQ0ZmVlMjRkNWYyN2RkYjY2OTQzODUyOGQ4M2I2ODRkOTAxYjc1YTY4ODlmZTc0ODhkZmM0Y2Y3YTFjIn19fQ=="
+    attribute: "GENERIC_ATTACK_DAMAGE"
+    amount: 1 # +1 to damage
+    recipe:
+      shape:
+        - "CCC"
+        - "CRC"
+        - "CXC"
+      ingredients:
+        R: REDSTONE
+        C: COPPER_INGOT
+        X: "BASE_ITEM"
+  armor_rune:
+    name: "&8&lЯдро брони&r"
+    texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWU5NTI5M2FjYmNkNGY1NWZhZjU5NDdiZmM1MTM1MDM4YjI3NWE3YWI4MTA4NzM0MWI5ZWM2ZTQ1M2U4MzkifX19"
+    attribute: "GENERIC_ARMOR"
+    amount: 4 # +2 to armor
+    recipe:
+      shape:
+        - "CCC"
+        - "CIC"
+        - "CXC"
+      ingredients:
+        I: IRON_BLOCK
+        C: COAL
+        X: "BASE_ITEM"
+  health_rune:
+    name: "&c&lЯдро жизни&r" # Название
+    texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmFmZjJlYjQ5OGU1YzZhMDQ0ODRmMGM5Zjc4NWI0NDg0NzlhYjIxM2RmOTVlYzkxMTc2YTMwOGExMmFkZDcwIn19fQ=="
+    attribute: "GENERIC_MAX_HEALTH"
+    amount: 4 # +2 hearts
+    recipe:
+      shape:
+        - "RRR"
+        - "RGR"
+        - "RXR"
+      ingredients:
+        R: REDSTONE
+        G: GOLDEN_APPLE
+        X: "BASE_ITEM"
