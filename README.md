@@ -1,53 +1,65 @@
-✨ Runes Plugin 1.20.1
+# ✨ Runes Plugin 1.20.1
 
-A plugin for Minecraft servers (Paper, JDK - 17) that introduces a system of magical runes (cores).
+🌍 **English** | [Русский](README.ru.md)
 
-These cores provide permanent bonuses to player stats when held in the off-hand and have a unique crafting system via a special "Element Block."
+[![Paper](https://img.shields.io/badge/Paper-1.20.1-blue)](https://papermc.io)
+[![Java](https://img.shields.io/badge/Java-17-orange)](https://www.oracle.com/java/)
+[![Maven](https://img.shields.io/badge/Build-Maven-red)](https://maven.apache.org/)
 
-🚀 Features
+A plugin for Minecraft servers (Paper, JDK 17) that introduces a system of magical runes (cores). These cores provide permanent bonuses to player stats when held in the off-hand and have a unique crafting system via a special "Elemental Block."
 
-Custom Attributes: Runes use the Minecraft attribute system (speed, damage, armor, health).
+---
 
-Dynamic UI: Built-in GUI for viewing recipes for all available runes.
+## 🚀 Features
 
-Persistent Data: Runes are protected from accidental installation as blocks and are correctly identified by the plugin.
+- **Custom attributes:** runes use the Minecraft attribute system (speed, damage, armor, health).
+- **Dynamic UI:** built-in GUI for viewing recipes for all available runes.
+- **Persistent data:** runes are protected from accidental installation as blocks and are correctly identified by the plugin.
+- **Database support:** SQLite storage for the player scoreboard settings.
+- **Flexible configuration:** full customization of textures (Base64), names, recipes, and effect strengths for each rune.
+- **Languages:** interface texts in English or Russian — switch with `language: en|ru` in `config.yml` (files in `lang/`).
 
-Database Support: Uses SQLite to store player scoreboard settings.
+---
 
-Flexible Configuration: Full customization of textures (Base64), names, recipes, and effect strengths for each rune.
+## 📜 Rune list (basic set)
 
-📜 Rune List (Basic Set)
+All runes are created using an Elemental Block — the basic crafting component for every rune.
 
-All runes are created using an Elemental Block.
+| Rune | Effect |
+| :--- | :--- |
+| 💎 Elemental Block | Base crafting component for all runes |
+| 🔮 Speed Core | Increases player movement speed |
+| 🔮 Damage Core | Increases melee attack power |
+| 🔮 Armor Core | Provides additional protection from incoming damage |
+| 🔮 Life Core | Increases maximum health |
 
-💎 Base Item - an Elemental Block is the basic component for crafting any rune.
+> You can add your own runes by adding them to `config.yml`.
 
-🔮 Magic Cores
+---
 
-Speed ​​Core - Increases player movement speed
+## 🎮 Commands
 
-Damage Core - Increases melee attack power
+| Command | Description |
+| :--- | :--- |
+| `/runes` | Opens an interactive menu with crafting recipes. |
+| `/runes toggle` | Toggles the scoreboard on/off. |
 
-Armor Core - Provides additional protection from incoming damage
+---
 
-Life Core - Increases maximum health
+## ⚙️ Installation
 
-! You can add your own runes by adding them to config.yml
-
-🎮 Commands
-
-/runes - Opens an interactive menu with crafting recipes.
-
-/runes toggle - Toggles the game's Scoreboard.
-
-⚙️ Installation
-
-1. Download the compiled plugin .jar file.
-
-2. Place it in the /plugins/ folder of your server.
-
+1. Download the compiled plugin `.jar` file.
+2. Place it in the `/plugins/` folder of your server.
 3. Restart the server.
+4. Configure `config.yml` if you want to change recipes or bonuses.
+5. Done! Use `/runes` to view recipes in the game.
 
-4. Configure the config.yml file if you want to change recipes or bonuses.
+## 🔨 Building from source
 
-5. Done! Use /runes to view recipes in the game.
+```bash
+git clone https://github.com/Zvezdo444et/RunesPlugin.git
+cd Runes
+mvn package
+```
+
+The finished plugin jar will be in the `target/` folder.

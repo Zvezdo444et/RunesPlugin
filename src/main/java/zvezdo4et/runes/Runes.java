@@ -9,6 +9,7 @@ import zvezdo4et.runes.listeners.GuiListener;
 import zvezdo4et.runes.listeners.JoinListener;
 import zvezdo4et.runes.listeners.RuneListener;
 import zvezdo4et.runes.managers.DatabaseManager;
+import zvezdo4et.runes.managers.LanguageManager;
 import zvezdo4et.runes.managers.RuneManager;
 import zvezdo4et.runes.managers.ScoreboardManager;
 
@@ -27,6 +28,7 @@ public final class Runes extends JavaPlugin {
             getDataFolder().mkdirs();
         }
         saveDefaultConfig();
+        LanguageManager.init(this);
 
         // Инициализация менеджеров
         this.dbManager = new DatabaseManager();
@@ -57,7 +59,9 @@ public final class Runes extends JavaPlugin {
 
     @Override
     public void onDisable() {
-
+        if (dbManager != null) {
+            dbManager.close();
+        }
     }
 
     public static Runes getInstance() {

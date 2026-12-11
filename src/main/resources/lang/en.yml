@@ -1,0 +1,19 @@
+command:
+  board-enabled: "&aScoreboard enabled!"
+  board-disabled: "&cScoreboard hidden!"
+  no-recipes: "&cNo rune recipes available in the config yet!"
+
+gui:
+  title: "Recipes ({id})"
+  back: "&e← Back"
+  close: "&cClose"
+  forward: "&eForward →"
+
+scoreboard:
+  title: "Runes"
+  player: "Player: "
+  online: "Online: "
+  hint-craft: "Learn rune crafting:"
+  hint-craft-command: " - "
+  hint-toggle: "Hide this scoreboard:"
+  hint-toggle-command: " - "

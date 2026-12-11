@@ -8,6 +8,7 @@ import org.bukkit.entity.Player;
 import org.bukkit.inventory.Inventory;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.inventory.meta.ItemMeta;
+import zvezdo4et.runes.managers.LanguageManager;
 import zvezdo4et.runes.managers.RuneManager;
 
 import java.util.ArrayList;
@@ -22,8 +23,10 @@ public class RecipeGui {
     }
 
     public void openInventory(Player player, String currentRuneId) {
-        Inventory inv = Bukkit.createInventory(new RecipeInventoryHolder(), 54,
-                ChatColor.DARK_BLUE + "Рецепты (" + currentRuneId + ")");
+        RecipeInventoryHolder holder = new RecipeInventoryHolder();
+        Inventory inv = Bukkit.createInventory(holder, 54,
+                ChatColor.DARK_BLUE + LanguageManager.get("gui.title", "id", currentRuneId));
+        holder.setInventory(inv);
 
         // Заполнение фона
         ItemStack filler = createNamedItem(Material.GRAY_STAINED_GLASS_PANE, " ");
@@ -41,17 +44,17 @@ public class RecipeGui {
 
         // Кнопка "Назад"
         if (currentIndex > 0) {
-            inv.setItem(48, createNamedItem(Material.ARROW, "&e← Назад"));
+            inv.setItem(48, createNamedItem(Material.ARROW, LanguageManager.get("gui.back")));
         } else {
             inv.setItem(48, createNamedItem(Material.GRAY_STAINED_GLASS_PANE, " "));
         }
 
         // Кнопка "Закрыть"
-        inv.setItem(49, createNamedItem(Material.BARRIER, "&cЗакрыть"));
+        inv.setItem(49, createNamedItem(Material.BARRIER, LanguageManager.get("gui.close")));
 
         // Кнопка "Вперед"
         if (currentIndex < allIds.size() - 1) {
-            inv.setItem(50, createNamedItem(Material.ARROW, "&eВперед →"));
+            inv.setItem(50, createNamedItem(Material.ARROW, LanguageManager.get("gui.forward")));
         } else {
             inv.setItem(50, createNamedItem(Material.GRAY_STAINED_GLASS_PANE, " "));
         }

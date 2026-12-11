@@ -13,24 +13,24 @@ public class ScoreboardManager {
 
     public void createBoard(Player player) {
         Scoreboard board = Bukkit.getScoreboardManager().getNewScoreboard();
-        Objective obj = board.registerNewObjective("runes", Criteria.DUMMY, ChatColor.GOLD + "" + ChatColor.BOLD + "Runes");
+        Objective obj = board.registerNewObjective("runes", Criteria.DUMMY, ChatColor.GOLD + "" + ChatColor.BOLD + LanguageManager.get("scoreboard.title"));
         obj.setDisplaySlot(DisplaySlot.SIDEBAR);
 
-        obj.getScore("§a" + ChatColor.WHITE + "Ник: " + ChatColor.YELLOW + player.getName()).setScore(0);
+        obj.getScore("§a" + ChatColor.WHITE + LanguageManager.get("scoreboard.player") + ChatColor.YELLOW + player.getName()).setScore(0);
 
         Team online = board.registerNewTeam("online");
         String entry = "§b" + ChatColor.BLACK + "" + ChatColor.WHITE;
         online.addEntry(entry);
-        online.setPrefix(ChatColor.WHITE + "Онлайн: " + ChatColor.GREEN);
+        online.setPrefix(ChatColor.WHITE + LanguageManager.get("scoreboard.online") + ChatColor.GREEN);
         online.setSuffix(String.valueOf(Bukkit.getOnlinePlayers().size()));
         obj.getScore(entry).setScore(0);
 
         obj.getScore("§c§1").setScore(0);
-        obj.getScore("§d" + ChatColor.WHITE + "Узнать крафт рун:").setScore(0);
-        obj.getScore("§e" + ChatColor.GRAY + " - " + ChatColor.AQUA + "/runes").setScore(0);
+        obj.getScore("§d" + ChatColor.WHITE + LanguageManager.get("scoreboard.hint-craft")).setScore(0);
+        obj.getScore("§e" + ChatColor.GRAY + LanguageManager.get("scoreboard.hint-craft-command") + ChatColor.AQUA + "/runes").setScore(0);
         obj.getScore("§f§2").setScore(0);
-        obj.getScore("§g" + ChatColor.WHITE + "Скрыть это табло:").setScore(0);
-        obj.getScore("§h" + ChatColor.GRAY + " - " + ChatColor.AQUA + "/runes toggle").setScore(0);
+        obj.getScore("§g" + ChatColor.WHITE + LanguageManager.get("scoreboard.hint-toggle")).setScore(0);
+        obj.getScore("§h" + ChatColor.GRAY + LanguageManager.get("scoreboard.hint-toggle-command") + ChatColor.AQUA + "/runes toggle").setScore(0);
 
         player.setScoreboard(board);
         boards.put(player.getName(), board);

@@ -6,6 +6,7 @@ import org.bukkit.command.CommandExecutor;
 import org.bukkit.command.CommandSender;
 import org.bukkit.entity.Player;
 import zvezdo4et.runes.managers.DatabaseManager;
+import zvezdo4et.runes.managers.LanguageManager;
 import zvezdo4et.runes.managers.RuneManager;
 import zvezdo4et.runes.managers.ScoreboardManager;
 import zvezdo4et.runes.ui.RecipeGui;
@@ -33,10 +34,10 @@ public class RunesCommand implements CommandExecutor {
 
             if (newState) {
                 sbManager.createBoard(player);
-                player.sendMessage(ChatColor.GREEN + "Табло включено!");
+                player.sendMessage(LanguageManager.get("command.board-enabled"));
             } else {
                 sbManager.removeBoard(player);
-                player.sendMessage(ChatColor.RED + "Табло скрыто!");
+                player.sendMessage(LanguageManager.get("command.board-disabled"));
             }
             return true;
         }
@@ -47,7 +48,7 @@ public class RunesCommand implements CommandExecutor {
             RecipeGui gui = new RecipeGui(runeManager);
             gui.openInventory(player, firstRuneId);
         } else {
-            player.sendMessage(ChatColor.RED + "В конфиге пока нет доступных рецептов рун!");
+            player.sendMessage(LanguageManager.get("command.no-recipes"));
         }
 
         return true;

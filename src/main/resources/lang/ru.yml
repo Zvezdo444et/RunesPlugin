@@ -1,0 +1,19 @@
+command:
+  board-enabled: "&aТабло включено!"
+  board-disabled: "&cТабло скрыто!"
+  no-recipes: "&cВ конфиге пока нет доступных рецептов рун!"
+
+gui:
+  title: "Рецепты ({id})"
+  back: "&e← Назад"
+  close: "&cЗакрыть"
+  forward: "&eВперед →"
+
+scoreboard:
+  title: "Runes"
+  player: "Ник: "
+  online: "Онлайн: "
+  hint-craft: "Узнать крафт рун:"
+  hint-craft-command: " - "
+  hint-toggle: "Скрыть это табло:"
+  hint-toggle-command: " - "

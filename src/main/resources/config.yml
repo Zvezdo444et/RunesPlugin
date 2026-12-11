@@ -1,3 +1,6 @@
+# Interface language: en or ru / Язык интерфейса: en или ru
+language: en
+
 base_item:
   id: "elemental_block" # Do not change under any circumstances!
   name: "&7&lЭлементный блок" # Название (можете менять)

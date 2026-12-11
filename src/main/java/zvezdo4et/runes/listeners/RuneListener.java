@@ -5,17 +5,20 @@ import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;
 import org.bukkit.event.block.BlockPlaceEvent;
 import org.bukkit.inventory.ItemStack;
+import org.bukkit.inventory.meta.ItemMeta;
 import zvezdo4et.runes.Runes;
 
 public class RuneListener implements Listener {
 
+    private static final NamespacedKey RUNE_KEY = new NamespacedKey(Runes.getInstance(), "rune_id");
+
     @EventHandler
     public void onPlace(BlockPlaceEvent event) {
         ItemStack item = event.getItemInHand();
-        if (item.getItemMeta() == null) return;
+        ItemMeta meta = item.getItemMeta();
+        if (meta == null) return;
 
-        NamespacedKey key = new NamespacedKey(Runes.getInstance(), "rune_id");
-        if (item.getItemMeta().getPersistentDataContainer().has(key)) {
+        if (meta.getPersistentDataContainer().has(RUNE_KEY)) {
             event.setCancelled(true);
         }
     }
