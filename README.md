@@ -1,64 +1,56 @@
-# ✨ Runes Plugin 1.20.1
+# RunesPlugin
 
-🌍 **English** | [Русский](README.ru.md)
+**English** | [Русский](README.ru.md)
 
-[![Paper](https://img.shields.io/badge/Paper-1.20.1-blue)](https://papermc.io)
-[![Java](https://img.shields.io/badge/Java-17-orange)](https://www.oracle.com/java/)
-[![Maven](https://img.shields.io/badge/Build-Maven-red)](https://maven.apache.org/)
+![Paper](https://img.shields.io/badge/Paper-1.20.1-blue?style=flat-square)
+![Java](https://img.shields.io/badge/Java-17-orange?style=flat-square)
+![Maven](https://img.shields.io/badge/Build-Maven-red?style=flat-square)
 
-A plugin for Minecraft servers (Paper, JDK 17) that introduces a system of magical runes (cores). These cores provide permanent bonuses to player stats when held in the off-hand and have a unique crafting system via a special "Elemental Block."
+A plugin for Minecraft servers (Paper, JDK 17) with a system of magical runes (cores). A rune held in the off-hand gives permanent bonuses to the player's stats, and runes are crafted through a special "Elemental Block".
 
----
+## Features
 
-## 🚀 Features
+- Runes use the Minecraft attribute system (speed, damage, armor, health).
+- Built-in GUI for viewing the recipes of all available runes.
+- Runes are protected from accidental installation as blocks and are correctly identified by the plugin.
+- SQLite storage for the player scoreboard settings.
+- Textures (Base64), names, recipes and effect strengths of every rune are editable in the config.
+- Interface texts in English or Russian, switched with `language: en|ru` in `config.yml` (files in `lang/`).
 
-- **Custom attributes:** runes use the Minecraft attribute system (speed, damage, armor, health).
-- **Dynamic UI:** built-in GUI for viewing recipes for all available runes.
-- **Persistent data:** runes are protected from accidental installation as blocks and are correctly identified by the plugin.
-- **Database support:** SQLite storage for the player scoreboard settings.
-- **Flexible configuration:** full customization of textures (Base64), names, recipes, and effect strengths for each rune.
-- **Languages:** interface texts in English or Russian — switch with `language: en|ru` in `config.yml` (files in `lang/`).
+## Rune list (basic set)
 
----
-
-## 📜 Rune list (basic set)
-
-All runes are created using an Elemental Block — the basic crafting component for every rune.
+All runes are created from an Elemental Block — the basic crafting component for every rune.
 
 | Rune | Effect |
 | :--- | :--- |
-| 💎 Elemental Block | Base crafting component for all runes |
-| 🔮 Speed Core | Increases player movement speed |
-| 🔮 Damage Core | Increases melee attack power |
-| 🔮 Armor Core | Provides additional protection from incoming damage |
-| 🔮 Life Core | Increases maximum health |
+| Elemental Block | Base crafting component for all runes |
+| Speed Core | Increases player movement speed |
+| Damage Core | Increases melee attack power |
+| Armor Core | Provides additional protection from incoming damage |
+| Life Core | Increases maximum health |
 
-> You can add your own runes by adding them to `config.yml`.
+You can add your own runes by adding them to `config.yml`.
 
----
-
-## 🎮 Commands
+## Commands
 
 | Command | Description |
 | :--- | :--- |
 | `/runes` | Opens an interactive menu with crafting recipes. |
 | `/runes toggle` | Toggles the scoreboard on/off. |
 
----
-
-## ⚙️ Installation
+## Installation
 
 1. Download the compiled plugin `.jar` file.
-2. Place it in the `/plugins/` folder of your server.
+2. Put it in your server's `/plugins/` folder.
 3. Restart the server.
 4. Configure `config.yml` if you want to change recipes or bonuses.
-5. Done! Use `/runes` to view recipes in the game.
+5. Use `/runes` in the game to view recipes.
 
-## 🔨 Building from source
+## Building from source
 
 ```bash
 git clone https://github.com/Zvezdo444et/RunesPlugin.git
-cd Runes
+cd RunesPlugin
 mvn package
 ```
 
